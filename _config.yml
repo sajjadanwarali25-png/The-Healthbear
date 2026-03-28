@@ -1,0 +1,7 @@
+# GitHub Pages Configuration
+title: "Healthbear – AI Health Companion"
+description: "Your AI-powered health guardian with real-time monitoring, AR alerts, and gamified wellness."
+url: "https://YOUR-USERNAME.github.io"
+baseurl: "/healthbear"
+theme: null
+plugins: []
